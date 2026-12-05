@@ -23,6 +23,15 @@ bash build
 bash run
 ```
 
+If you are on a Windows machine, run these batch scripts instead
+```
+# execute build script
+.\build.bat
+
+# execute run script
+.\run.bat
+```
+
 While running, the application will occupy the terminal window and can be accessible in-browser
 locally on port 5000 by typing [`localhost:5000`](http://localhost:5000) into the address bar.
 
